@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f0f0f;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.btn {
+  padding: 12px 24px;
+  background: #c49a5a;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e5ba6c;
+}
+
+header {
+  background: #181818;
+  padding: 15px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Playfair Display", serif;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #c49a5a;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #ccc;
+  font-size: 15px;
+  text-decoration: none;
+}
+#menutoggle {
+  display: none;
+}
+.menuicon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+.menu-btn {
+  display: none;
+  padding-left: 50%;
+  font-size: 26px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.nav-links a:hover {
+  color: #c49a5a;
+}
+
+.nav-right {
+  gap: 15px;
+}
+
+.nav-right :hover {
+  color: #c49a5a;
+}
+.section-title {
+  text-align: center;
+  font-family: "Playfair Display", serif;
+  margin: 20px;
+}
+.collections-grid {
+  width: 100%;
+  font-family: "Playfair Display", serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+  text-align: center;
+  gap: 20px;
+}
+.collection-card {
+  border-radius: 12px;
+  border: 1px solid #2a2a2a;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.Imga {
+  height: 280px;
+  width: 250px;
+  background-color: #181818;
+  margin: 10px;
+  padding: 10px;
+}
+.collection-card:hover {
+  border-color: #c49a5a;
+  transform: translateY(-5px);
+}
+
+a {
+  text-decoration: none;
+  color: #ffffff;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  margin-top: 40px;
+}
+@media (max-width: 768px) {
+  .nav-links.show {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+    padding-left: -20px;
+  }
+  .nav-links {
+    position: absolute;
+    right: 0;
+    top: 70px;
+    width: 200px;
+    background: #0f0f0f;
+    padding: 20px;
+    flex-direction: column;
+    color: white;
+    gap: 25px;
+    display: none;
+  }
+  .nav-link a {
+    color: #ccc;
+    font-size: 15px;
+    text-decoration: none;
+  }
+  .menu-icon {
+    display: block;
+  }
+
+  #menu-toggle {
+    display: flex;
+  }
+  .nav-links a:hover {
+    color: #c49a5a;
+  }
+}

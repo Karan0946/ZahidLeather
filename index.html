@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Zahid Leather</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="My App" />
+    <link rel="apple-touch-icon" href="zeslogo.png" />
+    <link rel="icon" type="image/png" sizes="50x50" href="zeslogo.png" />
+    <link rel="apple-touch-icon" href="zeslogo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awecollection.htmlsome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="zes.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="logo">ZES<span>LEATHER</span></div>
+        <label for="menu-toggle" class="menu-btn">☰</label>
+
+        <nav class="nav-link" id="navMenu">
+          <ul class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="bestseller.html">Best Sellers</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+            <div class="nav-right">
+              <a href="cart.html">Cart</a>
+              <span class="cart">🛒</span>
+            </div>
+            <button class="modebtn" onclick="toggleMode()" id="modeBtn">🌙</button>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- Main -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Timeless <span>Leather</span><br />Built to Last.</h1>
+          <p>
+            Premium handcrafted leather wallets, belts and purses designed for
+            everyday elegance.
+          </p>
+          <button class="btn"><a href="collections.html">Shop Now</a></button>
+        </div>
+
+        <div class="hero-image">
+          <img src="Bag.jpeg" class="hero-img" id="hero-img" alt="" width="100%" height="250px"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section id="collections">
+      <div class="container">
+        <h2 class="section-title">Collections</h2>
+
+        <div class="collections-grid">
+          <div class="collection-card"><a href="wallet.html">Wallets</a></div>
+          <div class="collection-card"><a href="purse.html">Purse</a></div>
+          <div class="collection-card"><a href="belt.html">Belts</a></div>
+          <div class="collection-card"><a href="bag.html">Bags</a></div>
+          <div class="collection-card"><a href="jacket.html">Jackets</a></div>
+          <div class="collection-card"><a href="perfume.html">Perfume</a></div>
+           <div class="collection-card"><a href="earing.html">Earings</a></div>
+            <div class="collection-card"><a href="keychain.html">Keychains</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">© 2025 Zahid Leather Co. All rights reserved.</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
