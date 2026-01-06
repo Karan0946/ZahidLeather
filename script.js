@@ -32,7 +32,7 @@ setInterval(() => {
   }, 400); // matches CSS transition time
 }, 2500); // change every 2.5 sec
 
-const btn = document.getElementById("modeBtn");
+/*const btn = document.getElementById("modeBtn");
 
 btn.addEventListener("click", () => {
   document.body.classList.toggle("dark");
@@ -42,4 +42,4 @@ btn.addEventListener("click", () => {
   } else {
     btn.textContent = "🌙";
   }
-});
+});*/
